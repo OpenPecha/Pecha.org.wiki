@@ -12,11 +12,11 @@
     --tibetan-font-conditional: var(--is-tibetan) var(--tibetan-font);
     font-family: var(--tibetan-font-conditional), var(--english-font));
 }`
-- First it will check if a string has --tibetan-font-conditional variable, if doesn't, then --english-font variable will be applied.
-- In var(--is-tibetan) variable, there are all the list of classname that should be applied for tibetan strings
-- In var(--tibetan-font) variable, there are either var(--tibetan-serif-font-family) or var(--tibetan-sans-serif-font-family)
-- In var(--tibetan-serif-font-family) variable, right now we have pass "Monlam Uni OuChan2"
-- In var(--tibetan-sans-serif-font-family) variable, right now we have pass "Monlam-bodyig Regular"
+- First it will check if a string has `--tibetan-font-conditional` variable, if doesn't, then `--english-font` variable will be applied.
+- In `var(--is-tibetan)` variable, there are all the list of classname that should be applied for tibetan strings
+- In `var(--tibetan-font)` variable, there are either `var(--tibetan-serif-font-family)` or `var(--tibetan-sans-serif-font-family)`
+- In `var(--tibetan-serif-font-family)` variable, right now we have pass "Monlam Uni OuChan2"
+- In `var(--tibetan-sans-serif-font-family)` variable, right now we have pass "Monlam-bodyig Regular"
 
 - 
 
