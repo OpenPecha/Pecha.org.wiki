@@ -10,7 +10,7 @@
 
 ***
 
-- In css, it checks whether the language is Tibetan or English \
+- In css, it checks whether the language is Tibetan or English as can be seen below\
 `* {`\
     `--tibetan-font-conditional: var(--is-tibetan) var(--tibetan-font);`\
     `font-family: var(--tibetan-font-conditional), var(--english-font);`\
@@ -19,10 +19,10 @@
 - `--tibetan-font-conditional` has two conditions, they are `var(--is-tibetan)` and `var(--tibetan-font)`
 - In `var(--is-tibetan)` variable, there are all the list of classname that should be applied for tibetan strings
 - In `var(--tibetan-font)` variable, there are either `var(--tibetan-serif-font-family)` or `var(--tibetan-sans-serif-font-family)`
-- In `var(--tibetan-serif-font-family)` variable, right now we have pass "Monlam Uni OuChan2"
-- In `var(--tibetan-sans-serif-font-family)` variable, right now we have pass "Monlam-bodyig Regular"
+- In `var(--tibetan-serif-font-family)` variable, right now we have pass "Monlam Uni OuChan2" webfont.
+- In `var(--tibetan-sans-serif-font-family)` variable, right now we have pass "Monlam-bodyig Regular" webfont.
 
 - For the website language in english, `var(--english-font)` is applied.
-- In `var(--english-font)` there are either `--english-sans-serif-font-family: "Roboto"` or `--english-serif-font-family: "IndUni-P-Regular"`
+- In `var(--english-font)` there are either `--english-sans-serif-font-family: "Roboto";` or `--english-serif-font-family: "IndUni-P-Regular";`
 
 ## List of applied changes to the strings for pecha.org's need 
