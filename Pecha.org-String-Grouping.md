@@ -25,4 +25,4 @@
 - For the website language in english, `var(--english-font)` is applied.
 - In `var(--english-font)` there are either `--english-sans-serif-font-family: "Roboto";` or `--english-serif-font-family: "IndUni-P-Regular";`
 
-## List of applied changes to the strings for pecha.org's need 
+## List of applied changes to the strings for pecha.org's need based on [card](https://github.com/orgs/OpenPecha/projects/87/views/1?filterQuery=iteration%3A&pane=issue&itemId=74606184&issue=OpenPecha%7Cpecha.org-roadmap%7C72)
