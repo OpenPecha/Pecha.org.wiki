@@ -6,7 +6,7 @@
 ### Why not on string size and other attributes like color ?
 - For string size and colors there is no need to apply grouping as these css can be directly applied on the string classname.
 
-### Webfont string grouping logic that sefaria did in css: 
+### Webfont string grouping logic that sefaria applied in css: 
 - In css, first it checks whether the language is Tibetan or English
 `* {
     --tibetan-font-conditional: var(--is-tibetan) var(--tibetan-font);
