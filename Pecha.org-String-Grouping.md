@@ -1,6 +1,6 @@
 ## Description of sefaria's string grouping
 
-### Where did string grouping is applied on ?
+#### Where did string grouping is applied on ?
 - String grouping is mainly applied on webfont.
 
 ### Why not on string size and other attributes like color ?
