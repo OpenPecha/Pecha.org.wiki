@@ -23,6 +23,6 @@
 - In `var(--tibetan-sans-serif-font-family)` variable, right now we have pass "Monlam-bodyig Regular"
 
 - For the website language in english, `var(--english-font)` is applied.
-- In `var(--english-font)` there are either `--english-sans-serif-font-family: "Roboto"` or \ `--english-serif-font-family: "IndUni-P-Regular"`
+- In `var(--english-font)` there are either `--english-sans-serif-font-family: "Roboto"` or `--english-serif-font-family: "IndUni-P-Regular"`
 
 ## List of applied changes to the strings for pecha.org's need 
