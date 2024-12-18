@@ -15,7 +15,7 @@
     `--tibetan-font-conditional: var(--is-tibetan) var(--tibetan-font);`\
     `font-family: var(--tibetan-font-conditional), var(--english-font);`\
 `}`
-- First it will check if a string has `--tibetan-font-conditional` variable, if doesn't, then `--english-font` variable will be applied.
+- For Website language in Tibetan `--tibetan-font-conditional` variable is applied , and for website language in English, `--english-font` variable will be applied.
 - `--tibetan-font-conditional` has two conditions, they are `var(--is-tibetan)` and `var(--tibetan-font)`
 - In `var(--is-tibetan)` variable, there are all the list of classname that should be applied for tibetan strings
 - In `var(--tibetan-font)` variable, there are either `var(--tibetan-serif-font-family)` or `var(--tibetan-sans-serif-font-family)`
