@@ -1,4 +1,3 @@
-# How to Create and Edit Plans on Pecha.org
 
 Follow these steps to create, manage, and edit plans on Pecha.org:
 
